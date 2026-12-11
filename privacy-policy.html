@@ -20,67 +20,151 @@
       }
       h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
       h2 { margin: 32px 0 8px; font-size: 20px; line-height: 1.3; }
+      h3 { margin: 20px 0 6px; font-size: 17px; line-height: 1.3; }
       p, ul { margin: 0 0 16px; }
       ul { padding-left: 24px; }
       li { margin-bottom: 6px; }
+      .updated { opacity: 0.75; }
+      .box {
+        margin: 0 0 24px;
+        padding: 12px 16px;
+        border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+        border-radius: 8px;
+      }
+      .box p { margin: 0 0 8px; font-weight: 600; }
+      .box ul { margin: 0; }
+      .box li { margin-bottom: 2px; }
+      .table-wrap { margin: 0 0 16px; overflow-x: auto; }
+      table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+      th, td {
+        padding: 6px 8px;
+        border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+        text-align: left;
+        vertical-align: top;
+      }
     </style>
   </head>
   <body>
     <main>
       <h1>Privacy Policy</h1>
-      <p>Effective date: December 10, 2026</p>
+      <p class="updated">Effective date: December 11, 2026 &middot; Last updated: December 11, 2026</p>
 
-      <p>i2so (&ldquo;we&rdquo;, &ldquo;us&rdquo;) makes apps for learning, productivity and play. This policy explains how we handle your information when you use our apps and websites. What applies to you depends on the app and the features you use.</p>
+      <p>i2so (&ldquo;we&rdquo;, &ldquo;us&rdquo;) makes apps for learning, productivity and play. i2so is a business name registered in Australia (ABN 20 275 175 345), based in New South Wales. We are responsible for (the &ldquo;controller&rdquo; of) the personal information described here.</p>
+      <p>This policy explains how we handle your information when you use our apps and websites. What applies to you depends on the app and the features you use. Many of our apps keep everything on your device and send us nothing.</p>
+
+      <nav class="box" aria-label="Contents">
+        <p>Contents</p>
+        <ul>
+          <li><a href="#information-we-collect">Information we collect</a></li>
+          <li><a href="#how-we-use-information">How we use information</a></li>
+          <li><a href="#third-party-services">Third-party services</a></li>
+          <li><a href="#advertising">Advertising</a></li>
+          <li><a href="#childrens-privacy">Children's privacy</a></li>
+          <li><a href="#delete-account">Keeping and deleting your data</a></li>
+          <li><a href="#storage-and-security">Security and where data is stored</a></li>
+          <li><a href="#your-rights">Your rights</a></li>
+          <li><a href="#regional">Information for your region</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
 
       <h2 id="information-we-collect">Information we collect</h2>
       <ul>
         <li><strong>Account information.</strong> Most of our apps don't need an account. If you create one that syncs with our server, we store your name, email address and sign-in details.</li>
-        <li><strong>What you create in an app.</strong> Notes, progress and settings are usually saved only on your device. If you're signed in to an account that syncs, what you save, such as vocabulary, practice results and voice recordings, is also stored on our server.</li>
-        <li><strong>Voice.</strong> Some apps use your microphone for speaking practice, with your permission. The speech recognition service on your device or browser, such as Apple's or Google's, may process the audio.</li>
-        <li><strong>Technical information.</strong> Our servers and the third-party services below may receive information such as your IP address, device type and device identifiers.</li>
+        <li><strong>What you create in an app.</strong> Notes, progress, scores and settings are usually saved only on your device. If you're signed in to an account that syncs, what you save, such as vocabulary, practice results and voice recordings, is also stored on our server.</li>
+        <li><strong>Voice.</strong> Some apps use your microphone for speaking practice, only with your permission. The speech recognition service on your device or browser, such as Apple's or Google's, may process the audio.</li>
+        <li><strong>Game scores.</strong> If you use a leaderboard, your score is sent to Apple Game Center or Google Play Games under your own player profile there. We only see what those services show, such as the scores and player names on the board.</li>
+        <li><strong>Text you send to AI features.</strong> When you use an AI feature, such as creating a quiz, the text it needs is sent to the AI provider to produce the result.</li>
+        <li><strong>Purchases.</strong> If an app sells anything, Apple or Google handle the payment. We receive a confirmation of what you bought, never your card details.</li>
+        <li><strong>Technical information.</strong> Our servers, our website host and the third-party services below may receive information such as your IP address, approximate location worked out from it, device type, operating system, device and advertising identifiers, and crash or performance data.</li>
         <li><strong>Messages.</strong> If you contact us, we receive your contact details and what you write.</li>
       </ul>
+      <p>We don't ask for sensitive information, such as health details, and we don't collect your precise location, contacts or photos.</p>
 
       <h2 id="how-we-use-information">How we use information</h2>
-      <p>We use information to provide and improve our apps, sync your data, answer your messages, keep our services secure, show ads in some apps, and meet our legal obligations. We don't sell your personal information.</p>
+      <p>We use information only for the purposes below. The last column shows the legal basis, which matters in places such as the European Economic Area and the United Kingdom.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Purpose</th><th>Information</th><th>Legal basis</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Provide the app, your account and sync</td><td>Account information, what you create</td><td>Providing the service you asked for (contract)</td></tr>
+            <tr><td>Speaking practice</td><td>Voice</td><td>Your consent (microphone permission)</td></tr>
+            <tr><td>Answer your messages</td><td>Messages, contact details</td><td>Providing the service; our legitimate interest in helping you</td></tr>
+            <tr><td>Show and measure ads</td><td>Technical information, ad interactions</td><td>Your consent where the law requires it; otherwise our legitimate interest in keeping apps free</td></tr>
+            <tr><td>Keep our apps secure, prevent fraud and cheating, fix problems</td><td>Technical information</td><td>Our legitimate interests</td></tr>
+            <tr><td>Improve our apps</td><td>Technical information, feedback</td><td>Our legitimate interests</td></tr>
+            <tr><td>Meet our legal obligations</td><td>What the law requires</td><td>Legal obligation</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We don't sell your personal information. We don't use it to make decisions about you that have legal or similarly significant effects.</p>
 
       <h2 id="third-party-services">Third-party services</h2>
-      <p>We share information with other companies only as needed to run our apps, or when the law requires it. Depending on the app, these services may include:</p>
+      <p>We share information with other companies only as needed to run our apps, or when the law requires it. Some act on our behalf; others, such as Apple and Google, also use it under their own policies. Depending on the app, these services may include:</p>
       <ul>
-        <li>Apple and Google, for downloads, payments, sign-in and game leaderboards;</li>
-        <li>Google AdMob, for ads;</li>
+        <li>Apple and Google, for downloads, payments, sign-in and game leaderboards (Game Center and Google Play Games);</li>
+        <li>Google AdMob, for ads, and Google's User Messaging Platform, for the ad consent form;</li>
         <li>YouTube, for videos;</li>
         <li>Google Gemini, for AI features such as quizzes;</li>
         <li>cloud and website hosting, such as Amazon Web Services and GitHub;</li>
-        <li>market data and news providers;</li>
-        <li>Google Fonts and Google Maps, on our website.</li>
+        <li>market data and news providers, such as Yahoo Finance and news feeds;</li>
+        <li>Google Fonts, Google Maps and YouTube, on our website.</li>
       </ul>
-      <p>Their own privacy policies apply, including <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's</a> (which also covers YouTube).</p>
+      <p>When you share something from an app, such as a picture of your score, it goes through your device's share sheet to the place you choose. We don't receive it.</p>
+      <p>We may also share information if the law requires it, to protect people's safety or our rights, or with someone who takes over an app (who must then follow this policy). Their own privacy policies apply, including <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's</a> (which also covers YouTube).</p>
 
       <h2 id="advertising">Advertising</h2>
-      <p>Some apps use Google AdMob to show ads. AdMob may use information such as your IP address and device identifiers to show and measure ads. You can limit ad tracking in your device settings. Learn <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses this information</a>.</p>
+      <p>Some apps use Google AdMob to show ads. AdMob may use information such as your IP address, device and advertising identifiers and how you interact with ads to show ads, measure them and prevent fraud. Learn <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses this information</a>.</p>
+      <ul>
+        <li><strong>Personalized or not.</strong> Depending on the app and your choices, ads may be personalized (based on your interests) or non-personalized (based on the app you're using and your general location).</li>
+        <li><strong>Consent.</strong> Where the law requires it, such as in the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent before ads use your information. You can change your choice later with &ldquo;Ad choices&rdquo; (or similar) in the app's settings.</li>
+        <li><strong>Your device settings.</strong> On iPhone and iPad, apps can only use your advertising identifier if you allow tracking. On Android, you can delete or reset your advertising ID in your device settings.</li>
+        <li><strong>Apps made for children</strong> only show non-personalized ads, as described below.</li>
+      </ul>
 
       <h2 id="childrens-privacy">Children's privacy</h2>
-      <p>Some of our apps are made for children. They don't need an account on our server, and we don't ask children to send us personal information. If one of these apps shows ads, AdMob may receive technical information as described above.</p>
-      <p>Accounts that sync with our server are for people aged 13 or older. If you believe a younger child has given us personal information, contact us and we'll delete it.</p>
+      <p>Some of our apps are made for children. In those apps:</p>
+      <ul>
+        <li>there is no account on our server, and we don't ask children for personal information;</li>
+        <li>there is no chat, and no way to send messages or upload content to other people;</li>
+        <li>any ads are non-personalized, and we tell Google that the app is directed at children so that it limits the information it uses;</li>
+        <li>leaderboards, if any, use Apple Game Center or Google Play Games, which parents can control with Screen Time or Google Family Link.</li>
+      </ul>
+      <p>Accounts that sync with our server are for people aged 13 or older, or older where the law where you live requires it. If you're a parent or guardian and believe your child has given us personal information, <a href="#contact">contact us</a> and we'll delete it.</p>
 
       <h2 id="delete-account">Keeping and deleting your data</h2>
       <ul>
         <li><strong>On your device:</strong> data stays until you delete it or remove the app. Your device's backups may keep a copy.</li>
         <li><strong>On our server:</strong> we keep your account data until you ask us to erase it. Deleting your account in the app closes it. To have your data permanently erased, email <a href="mailto:admin@i2so.com">admin@i2so.com</a> from your account's email address and tell us which app you use. We'll erase it within 30 days, except anything the law requires us to keep.</li>
+        <li><strong>Messages to us:</strong> we keep them as long as we need to help you and keep a record of what we agreed, then delete them.</li>
+        <li><strong>Information held by Apple, Google and other services:</strong> they keep it under their own policies. You can delete it with them, for example in your Google or Apple account settings.</li>
       </ul>
 
-      <h2 id="storage-and-security">Security</h2>
-      <p>We take reasonable steps to protect your information, but no system is completely secure. Our servers and service providers may be located outside your country.</p>
+      <h2 id="storage-and-security">Security and where data is stored</h2>
+      <p>We take reasonable steps to protect your information, such as encrypted connections and limited access, but no system is completely secure.</p>
+      <p>Our servers and service providers may be located outside your country, including in Australia and the United States. When we transfer personal information from places such as the European Economic Area or the United Kingdom, we use the safeguards the law requires, such as standard contractual clauses.</p>
 
       <h2 id="your-rights">Your rights</h2>
-      <p>You can ask us for a copy of your personal information, or ask us to correct or delete it. You may have other rights where you live, including the right to complain to your local privacy regulator.</p>
+      <p>You can ask us for a copy of your personal information, or ask us to correct or delete it. Depending on where you live, you may also have the right to object to or limit how we use it, to receive it in a portable format, and to withdraw your consent at any time (this doesn't affect what we did before).</p>
+      <p>To make a request, email <a href="mailto:admin@i2so.com">admin@i2so.com</a>. We may need to check your identity first. We'll reply within 30 days, or sooner if the law requires. You won't be treated differently for using your rights. You also have the right to complain to your local privacy regulator.</p>
+
+      <h2 id="regional">Information for your region</h2>
+      <h3>European Economic Area, United Kingdom and Switzerland</h3>
+      <p>The legal bases we rely on are shown in <a href="#how-we-use-information">How we use information</a>. Where we rely on our legitimate interests, you can object. Where we rely on your consent, you can withdraw it at any time. You can complain to the data protection authority where you live or work.</p>
+      <h3>United States</h3>
+      <p>We don't sell personal information for money. In some apps, personalized ads may count as &ldquo;sharing&rdquo; or &ldquo;targeted advertising&rdquo; under some state laws. You can opt out with your device's advertising settings or &ldquo;Ad choices&rdquo; where an app offers it. Our apps made for children are designed to follow the Children's Online Privacy Protection Act (COPPA). Our websites don't respond to &ldquo;Do Not Track&rdquo; browser signals, because there is no common standard for them, and we don't use our websites to track you across other sites.</p>
+      <h3>Australia</h3>
+      <p>We handle personal information in line with the Australian Privacy Principles in the Privacy Act 1988. If you have a complaint, please contact us first. If you're not satisfied with our reply within 30 days, you can complain to the <a href="https://www.oaic.gov.au/" target="_blank" rel="noopener">Office of the Australian Information Commissioner</a>.</p>
 
       <h2 id="changes">Changes to this policy</h2>
-      <p>We may update this policy as our apps change. We'll post the new version here and update the effective date.</p>
+      <p>We may update this policy as our apps change. We'll post the new version here and update the date. If a change is important, we'll also tell you in the app or on this page before it takes effect, where we can.</p>
 
       <h2 id="contact">Contact us</h2>
       <p>Email us at <a href="mailto:admin@i2so.com">admin@i2so.com</a>.</p>
+      <p>i2so, a business name registered in Australia (ABN 20 275 175 345), New South Wales.</p>
       <p>See also our <a href="terms-of-service.html">Terms of Service</a>.</p>
     </main>
   </body>
